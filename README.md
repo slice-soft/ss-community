@@ -32,6 +32,16 @@ It is the **organizational and strategic foundation** of the SliceSoft ecosystem
 
 ---
 
+## Where to talk
+
+| Place | For |
+|---|---|
+| **This repository** | Governance: the rules, policies, and RFCs that apply to every project |
+| **[SliceSoft Discord](https://discord.gg/JTTXyX5cEQ)** | Community: questions and chat about Keel and the Go / web libraries |
+| **[Abeki Studio Discord](https://discord.gg/fBY3phPJzV)** | Community: games, playtests, and the GameForge Godot addons |
+
+---
+
 ## How decisions are made
 
 Major changes to any SliceSoft project follow the governance process described in `GOVERNANCE.md`.

@@ -1,0 +1,37 @@
+name: RFC (request for comments)
+description: Propose a major change to a SliceSoft project before building it (see GOVERNANCE.md).
+title: "RFC: "
+labels: ["RFC"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Repository or area affected (e.g. ss-keel-core, Keel CLI, the whole ecosystem).
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: What problem does this solve, and why now?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change? Include API sketches or examples if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Breaking changes, migration path, and who is affected.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
