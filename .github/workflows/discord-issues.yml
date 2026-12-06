@@ -1,0 +1,15 @@
+name: Discord issue notify
+
+on:
+  issues:
+    types: [opened, labeled]
+
+jobs:
+  notify:
+    uses: slice-soft/ss-pipeline/.github/workflows/discord-issue-notify.yml@v0
+    with:
+      routes: |
+        RFC=DISCORD_WH_RFCS
+      thread-prefix: "[RFC]"
+      include-body: true
+    secrets: inherit

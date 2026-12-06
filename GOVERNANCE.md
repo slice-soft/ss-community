@@ -49,10 +49,15 @@ The following require a formal discussion before merging:
 
 For these cases, contributors must:
 
-1. Open a discussion issue labeled `RFC`
+1. Open an issue labeled `RFC` in the repository it affects (in this repository for ecosystem-wide proposals; the RFC issue template here sets the label)
 2. Describe the motivation, proposal, and impact
 3. Allow community feedback
 4. Wait for maintainer approval before implementation
+
+The issue is the record: the proposal, the discussion that matters, and the decision live there.
+Repositories that use the `discord-issue-notify.yml` workflow from `ss-pipeline` also announce RFC
+issues automatically in the `#rfcs` forum of the [SliceSoft Discord](https://discord.gg/JTTXyX5cEQ),
+where anyone can talk them through.
 
 ---
 
