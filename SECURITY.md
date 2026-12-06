@@ -3,13 +3,16 @@
 ## Supported Versions
 
 We support only the latest released version of each project. We recommend always keeping your dependencies up to date.
+Release candidates (`-rc`) are for testing and do not get security fixes.
 
-| Project | Supported |
-|---|---|
-| ss-keel-core | latest ✅ |
-| keel | latest ✅ |
-| ss-bootstrap-python-iot | latest ✅ |
-| ss-design-system | latest ✅ |
+| Area | Project | Supported |
+|---|---|---|
+| Keel | `keel` (CLI) | latest ✅ |
+| Keel | `ss-keel-core` | latest ✅ |
+| Keel addons | `ss-keel-gorm`, `ss-keel-mongo`, `ss-keel-redis`, `ss-keel-jwt`, `ss-keel-oauth`, `ss-keel-otel`, `ss-keel-devpanel`, `ss-keel-cron`, `ss-keel-mail` | latest ✅ |
+| Libraries | `ss-stencil-web-components-lib`, `ss-design-system`, `ss-cloudflare-modules-iac`, `ss-pipeline` | latest ✅ |
+| GameForge (Godot) | `ss-gameforge-godot` addons, `ss-godot-addonkit`, `ss-godot-shader-studio` | latest ✅ |
+| Tools | `ss-bootstrap-python-iot`, `ss-transcriber` | latest ✅ |
 
 ---
 
@@ -19,7 +22,7 @@ We support only the latest released version of each project. We recommend always
 
 If you discover a security issue in any SliceSoft project, please report it privately by emailing:
 
-**slicesoft@juancadev.com**
+**hola@slicesoft.dev**
 
 Include in your report:
 
